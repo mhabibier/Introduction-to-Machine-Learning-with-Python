@@ -1,0 +1,73 @@
+{
+  "python": "3.13.0",
+  "waktu_utc": "2026-12-17T14:01:01.479924+00:00",
+  "versi": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "nltk": "3.10.4",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "notebooks": [
+    {
+      "notebook": "01_pengantar.ipynb",
+      "status": "berhasil",
+      "detik": 5.49,
+      "code_cells": 4,
+      "sha256": "7a2b2378c51a2fbab31c2a851d0192ccad7e60d73f0ca08874ba022906b3b0be"
+    },
+    {
+      "notebook": "02_supervised_learning.ipynb",
+      "status": "berhasil",
+      "detik": 6.48,
+      "code_cells": 6,
+      "sha256": "1e12451bdaed48ab28b3beb33134c5163f77c9506925d5918b792444ace6bc96"
+    },
+    {
+      "notebook": "03_unsupervised_learning.ipynb",
+      "status": "berhasil",
+      "detik": 10.28,
+      "code_cells": 6,
+      "sha256": "2f72c670e69cf180dfb621599a3934988249545818c5620aab48a0a2caad6434"
+    },
+    {
+      "notebook": "04_representasi_dan_fitur.ipynb",
+      "status": "berhasil",
+      "detik": 6.19,
+      "code_cells": 5,
+      "sha256": "b08116175cfcfae25e583e084a429d5330abb8bb415441dc70a1a043d7ef5f0c"
+    },
+    {
+      "notebook": "05_evaluasi_model.ipynb",
+      "status": "berhasil",
+      "detik": 5.56,
+      "code_cells": 5,
+      "sha256": "35319ab98f2f8c8a2605d44b61933abb224c1b1cfc808c033d4db083ede2b142"
+    },
+    {
+      "notebook": "06_pipeline.ipynb",
+      "status": "berhasil",
+      "detik": 5.43,
+      "code_cells": 4,
+      "sha256": "1e865cca40bcc13cb052a8080bb14d9c0dcc087bbab7c670222500b30d59c073"
+    },
+    {
+      "notebook": "07_data_teks.ipynb",
+      "status": "berhasil",
+      "detik": 49.6,
+      "code_cells": 6,
+      "sha256": "8fc289f2674c2e272c412c1a39238f992d091dabbb7fa79022c6456e505d3812"
+    },
+    {
+      "notebook": "08_penutup.ipynb",
+      "status": "berhasil",
+      "detik": 4.64,
+      "code_cells": 3,
+      "sha256": "20d0d0f3b0bd1d0026a141795b2aee127cc142d81e0abb555c90d9a85c91e0b5"
+    }
+  ]
+}
